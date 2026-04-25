@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>Stackworx.AspNetCore.DevTools</RootNamespace>
+        <PackageId>Stackworx.AspNetCore.DevTools</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>Stackworx</Authors>
+        <Description>ASP.NET Core developer tools for local development: token-based one-click auth middleware, configurable sign-in callbacks, local JSON config injection, and dev login URL helpers.</Description>
+        <PackageTags>aspnetcore;devtools;middleware;authentication;development</PackageTags>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/stackworx-dotnet/Stackworx.AspNetCore</RepositoryUrl>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="..\..\LICENSE" Pack="true" PackagePath="" />
+        <None Include="..\..\README.md" Pack="true" PackagePath="" />
+    </ItemGroup>
+
+</Project>
